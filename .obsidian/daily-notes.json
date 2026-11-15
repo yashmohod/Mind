@@ -1,0 +1,5 @@
+{
+  "format": "YYYY-MM-DD",
+  "folder": "Setup/Daily_notes",
+  "template": "Setup/templates/daily.md"
+}
