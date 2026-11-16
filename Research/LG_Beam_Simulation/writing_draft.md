@@ -14,6 +14,21 @@ The light beam used in the simulation is Laguerre-Gaussian beam with wavelength 
 
 ### Draft 3
 
+In this study we simulate the motion of particles in a fixed laboratory frame by tracking the origin and orientation of particle-frame axes $(u_{1},u_{2},u_{3})$ attached to the cluster at the center of mass as shown in Fig.~\ref{fig1}(a). The particle geometries used are spheres, dimers which are identical spheres rigidly bound with rotationally symmetric around $u_{3}$ axis  and asymmetric trimers which are dimers perturbed by a third smaller sphere added in the $(u_{1},u_{2})$ plane touching both the spheres of dimer as shown in Fig.~\ref{fig1}(c). These particles are colloidal spheres with a refractive index of $1.45 +0.001i$. The imaginary part of the refractive index allows the particles to absorb angular momentum and spin about $u_3$.
+
+The light beam used in the simulation is Laguerre-Gaussian beam with wavelength $\lambda_{0} = 1064 nm $ focused at the laboratory frame's origin in the +z direction. 
+The beam passes through an NA$1.2$ objective resulting in a tight focus needed to trap in three dimension. The beam is either left circularly polarized (LCP) $(1,i)$ or right circularly polarized (RCP) $(1,-i)$. The azimuthal mode index ranges from $\pm 1$ to $\pm 5$ for spheres, from -5 to 5 for dimers and fixed at 3 for trimers. Varying the azimuthal mode index helps simulate the range from non-orbiting to orbiting behaviour. 
+
+
+
+
+### Draft 4
+
+In this study we simulate the motion of particles in a fixed laboratory frame by tracking the origin and orientation of particle-frame axes attached to the cluster. The fixed laboratory frame is defined by the focus at the origin in the +z direction of the light beam used which is a Laguerre-Gaussian beam. The origin of the particle-frame axes $u_{1},u_{2},$ and $u_{3}$ sits at the center of mass (COM) of the cluster. 
+
+The particle geometries used are spheres, dimers which are two identical spheres rigidly bound and rotationally symmetric around $u_{3}$ axis,  and asymmetric trimers which are dimers perturbed by a third smaller sphere added along $u_{1}$ touching both the spheres of the dimer as shown in Fig.~\ref{fig1}(c). These particles consist of colloidal spheres with a refractive index of $1.45 +0.001i$ and radius of \SI{0.4}{\micro\meter} except the smaller sphere in the trimer which is set by a ratio of 0.25 resulting in a radius of \SI{0.1}{\micro\meter}. The imaginary part of the refractive index allows the particles to absorb angular momentum and spin about $u_3$. The medium in which the particles are suspended is water with refractive index of $n_{med} = 1.33$, viscosity $\eta = 1.0\times10^{-3} Pa\cdot s$ and temperature of $T=295 K$. 
+
+The light beam wavelength in vacuum is $\lambda_{0} = \SI{1064}{\nano\meter}$. The beam passes through an $\mathrm{NA} = 1.2$ objective resulting in a tight focus needed to trap in dimensions. The beam is left or right circularly polarized, and (1, i) and (1, −i) are the corresponding unnormalized Jones vectors. The azimuthal mode index ranges from $l =\pm 1$ to $l=\pm 5$ for spheres, from $l=-5$ to $l=5$ for dimers and fixed at $l=3$ for trimers.  
 
 
 
