@@ -1,5 +1,7 @@
 [
   "editing-toolbar",
   "quickadd",
-  "obsidian-vimrc-support"
+  "obsidian-vimrc-support",
+  "templater-obsidian",
+  "open-tab-settings"
 ]

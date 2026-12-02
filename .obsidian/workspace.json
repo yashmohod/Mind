@@ -4,41 +4,129 @@
     "type": "split",
     "children": [
       {
-        "id": "5334537ad37d3663",
+        "id": "01a155396cea3bfa",
         "type": "tabs",
         "children": [
           {
-            "id": "1f0a5f2c5dbad45b",
+            "id": "73bccc395cc417af",
             "type": "leaf",
             "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MFE Applications Checklist.md",
+                "file": "projects/ALL/Total Overview.md",
                 "mode": "source",
                 "source": false
               },
               "pinned": true,
               "icon": "lucide-file",
-              "title": "MFE Applications Checklist"
+              "title": "Total Overview"
             }
           },
           {
-            "id": "1be8dd9241e7ff6f",
+            "id": "74edec39bd63b096",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Research/LG_Beam_Simulation/writing_draft.md",
+                "file": "Setup/TODOs/Georgia Tech Application.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "writing_draft"
+              "title": "Georgia Tech Application"
+            }
+          },
+          {
+            "id": "310426e4f31acde8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Setup/templates/daily.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "daily"
+            }
+          },
+          {
+            "id": "1d9be328f3fb7530",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Setup/Daily_notes/2026-11-29.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-11-29"
+            }
+          },
+          {
+            "id": "7f7739a2127e200e",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Setup/TODOs/Finish taste test.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Finish taste test"
+            }
+          },
+          {
+            "id": "3b12881304d703f0",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/reading/Reads.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Reads"
+            }
+          },
+          {
+            "id": "231661af9919e2f8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PGRE_Reading_Map.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "PGRE_Reading_Map"
+            }
+          },
+          {
+            "id": "f673ed97e6740d1b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "knowledge/Math/Vector Calculas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Vector Calculas"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -100,7 +188,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 253.56289291381836
+    "width": 259.6875
   },
   "right": {
     "id": "2105aac751d9f7e4",
@@ -178,7 +266,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Setup/Log/lkjsf.md",
+                "file": "Setup/templates/todo.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,46 +292,47 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "zk-prefixer:Create new unique note": false
+      "zk-prefixer:Create new unique note": false,
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "1be8dd9241e7ff6f",
+  "active": "310426e4f31acde8",
   "lastOpenFiles": [
-    "The Plan/Plan B/Taste test thoughts.md",
-    "Setup/Daily_notes/2026-11-15.md",
-    "The Plan/Plan C",
-    "The Plan/Plan B",
-    "The Plan/Plan A",
-    "Setup/Daily_notes/2026-11-14.md",
-    "MFE Applications Checklist.md",
-    "Research/LG_Beam_Simulation/writing_draft.md",
-    "The Plan/Plan A/overview.md",
-    "The Plan/Plan B/overview.md",
-    "The Plan/Plan A.md",
-    "The Plan/Plan B.md",
-    "The Plan",
-    "Overview.base",
-    "Target Companies.md",
+    "documents/Law/[Words of Freedom] B. R. Ambedkar - Words of Freedom, Ideas of a Nation (2010, Penguin Books) - libgen.li.epub",
+    "documents/Law/Unconfirmed 747892.crdownload",
+    "documents/Law/Indian Consitution.pdf",
+    "documents/Law/Unconfirmed 559267.crdownload",
+    "documents/Law",
+    "documents/personal/degree.pdf",
+    "documents/personal/IB Diploma Certificate- Yash Mohod.pdf",
+    "documents/personal/Unconfirmed 411627.crdownload",
+    "Setup/TODOs/Georgia Tech Application.md",
     "PGRE_Reading_Map.md",
-    "Setup/Daily_notes/2026-09-27.md",
-    "Setup/TODOs/Debt settlement.md",
-    "Setup/Log/test.md",
-    "Setup/Log",
-    "Untitled.md",
-    "Setup/TODOs/1794669584-GZNR.md",
-    "Setup/templates/todo.md",
-    "Setup/Log/lkjsf.md",
+    "Setup/Daily_notes/2026-11-29.md",
+    "Setup/TODOs/Finish taste test.md",
+    "Target Companies.md",
+    "Setup/TODOs/chek in with kirean.md",
+    "projects/IC_MAPS",
+    "Setup/TODOs/check server access.md",
+    "Setup/TODOs/deploy on main server if possible.md",
+    "projects/IC_RMIS",
+    "Setup/TODOs/Patrol car tracking system.md",
+    "projects/patrol_car_tracker/overview.md",
+    "Setup/TODOs/beam crossection visulization.md",
+    "projects/lg_beam_paper",
+    "projects/ALL/Total Overview.md",
     "Setup/templates/daily.md",
-    "templete.md",
-    "Setup/templates/project.md",
-    "Setup/templates/source.md",
-    "Setup/templates/knowledge.md",
-    "Setup/templates/idea.md",
-    "Setup/templates/note.md",
-    "Setup/Log/202609271116.md",
-    "Setup",
-    "Daily_notes/2026/09/27",
-    "Daily_notes/2026/09",
-    "Daily_notes/2026"
+    "Setup/templates/todo.md",
+    "knowledge/Math/Vector Calculas.md",
+    "projects/reading/reads/Quantitative Trading.md",
+    "projects/reading/Reads.md",
+    "_mdbase/README.md",
+    "_mdbase/contracts/tasknotes.settings/1.1.0.md",
+    "_mdbase/contracts/mdbase.app-settings/2.0.0.md",
+    "Setup/TODOs/null.md",
+    "projects/plan_b_phd/PhD.md",
+    "Setup/TODOs/Columbia Application.md",
+    "projects/plan_a_mfe/MFE.md",
+    "Setup/Daily_notes/2026-11-22.md"
   ]
 }

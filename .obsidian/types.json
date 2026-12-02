@@ -3,6 +3,11 @@
     "aliases": "aliases",
     "cssclasses": "multitext",
     "tags": "tags",
-    "created": "date"
+    "created": "date",
+    "due": "date",
+    "from": "datetime",
+    "to": "datetime",
+    "status": "checkbox",
+    "started": "date"
   }
 }

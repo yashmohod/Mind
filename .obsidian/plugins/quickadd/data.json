@@ -4,7 +4,7 @@
       "id": "bcc7c228-88a6-4f61-8767-7efbd42331ba",
       "name": "Todo",
       "type": "Template",
-      "command": true,
+      "command": false,
       "templatePath": "Setup/templates/todo.md",
       "fileNameFormat": {
         "enabled": true,
